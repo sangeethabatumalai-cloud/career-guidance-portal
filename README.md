@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portal penerokaan kerjaya untuk dewasa berumur 49 hingga 60 tahun.">
-<title>Portal Penerokaan Kerjaya | 49–60 Tahun</title>
+<meta name="description" content="Portal penerokaan kerjaya untuk dewasa berumur 45 hingga 60 tahun.">
+<title>Portal Penerokaan Kerjaya | 45–60 Tahun</title>
 <style>
 :root{--purple:#512a82;--purple2:#8052b5;--lav:#f2ebfa;--gold:#f4d58d;--ink:#282238;--muted:#6e6878;--white:#fff;--line:#e8e1ef;--bg:#fbf9fd;--green:#2f795c}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
@@ -58,7 +58,7 @@ footer{background:#321653;color:#eee5f7;padding:28px 6vw;text-align:center;font-
   </nav>
   <div class="hero">
     <div>
-      <span class="eyebrow">Panduan kerjaya • Dewasa 49–60 tahun</span>
+      <span class="eyebrow">Panduan kerjaya • Dewasa 45–60 tahun</span>
       <h1>Kenali Diri,<br>Rancang Kerjaya.</h1>
       <p>Terokai minat, gunakan pengalaman, tingkatkan kemahiran dan rancang fasa kehidupan seterusnya dengan lebih yakin.</p>
       <div class="actions">
@@ -72,7 +72,7 @@ footer{background:#321653;color:#eee5f7;padding:28px 6vw;text-align:center;font-
 
 <main>
 <section id="tentang">
-  <div class="section-head"><span class="kicker">Selamat datang</span><h2>Kerjaya yang bermakna pada setiap peringkat usia</h2><p class="lead">Usia 49–60 tahun boleh menjadi masa untuk menilai semula keutamaan, berkongsi pengalaman dan membuat persediaan untuk masa depan.</p></div>
+  <div class="section-head"><span class="kicker">Selamat datang</span><h2>Kerjaya yang bermakna pada setiap peringkat usia</h2><p class="lead">Usia 45–60 tahun boleh menjadi masa untuk menilai semula keutamaan, berkongsi pengalaman dan membuat persediaan untuk masa depan.</p></div>
   <div class="grid">
     <article class="card"><div class="emoji">🎯</div><h3>Kenali potensi diri</h3><p>Kenal pasti minat, kekuatan, nilai dan pengalaman yang boleh dimanfaatkan.</p></article>
     <article class="card"><div class="emoji">📚</div><h3>Terus belajar</h3><p>Tingkatkan kemahiran, celik digital dan kesediaan menyesuaikan diri dengan perubahan kerja.</p></article>
@@ -152,7 +152,7 @@ footer{background:#321653;color:#eee5f7;padding:28px 6vw;text-align:center;font-
 </section>
 </main>
 <footer>
-  <strong>Portal Penerokaan Kerjaya | Dewasa 49–60 Tahun</strong><br>
+  <strong>Portal Penerokaan Kerjaya | Dewasa 45–60 Tahun</strong><br>
   Kenali diri • Terokai peluang • Rancang masa depan<br>
   <span>Portal pendidikan dan kesedaran kerjaya. Pautan luar tertakluk kepada terma penyedia masing-masing.</span>
 </footer>
